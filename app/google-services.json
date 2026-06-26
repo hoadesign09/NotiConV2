@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "473781552053",
+    "firebase_url": "https://noticonv2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "noticonv2",
+    "storage_bucket": "noticonv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473781552053:android:c146c02f03b4a7b08b0ffc",
+        "android_client_info": {
+          "package_name": "com.example.noticonv2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAl2Nx8MFkVFd3EOKXC67-IYe7h--ObCxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
